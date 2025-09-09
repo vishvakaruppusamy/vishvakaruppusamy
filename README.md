@@ -1,4 +1,4 @@
-## Hi there 👋 It's me Sivaguru
+## Hi there 👋 It's me vishva
 🎓 I am a Computer science student and web developer.<br><br>💻 I build websites and web apps using HTML, CSS, JavaScript.<br><br>⚛️ I also work with Node.js and express.js for modern web development.<br><br>📚 I enjoy learning new technologies and improving my skills.<br><br>🧩 I like to solve problems by writing clean and efficient code.<br><br>🤖 Currently, I am exploring React and building projects with it.<br><br>🚀 Let’s connect and create great projects together!
 
 
